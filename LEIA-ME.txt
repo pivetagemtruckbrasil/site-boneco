@@ -1,0 +1,11 @@
+PUBLICAR NA VERCEL
+1. Extraia o ZIP e envie os arquivos para um repositório no GitHub.
+2. Na Vercel: Add New > Project > importe o repositório. Framework: Other. Deploy.
+
+EDITAR
+1. Abra seusite/dono, altere o que quiser e adicione as fotos.
+2. Clique em "Baixar data.json", substitua o data.json no GitHub. A Vercel atualiza sozinha.
+
+LIMITES
+- O painel não tem senha. Quem abrir só altera o próprio navegador, não o site publicado.
+- A agenda fica só no aparelho onde você a preenche; pedidos chegam pelo WhatsApp.

@@ -1,0 +1,105 @@
+{
+ "brand": "SÓ AS DE ORIGEM",
+ "domain": "Originalidade.com",
+ "bannerTitle": "",
+ "bannerSubtitle": "SEJA - BEM VINDO!",
+ "bannerCta": "Curtiu?🛒",
+ "bannerCtaAlign": "center",
+ "title": "SEJA BEM VINDO",
+ "highlight": "/BONECO ART OFICIAL",
+ "subtitle": "ORIGEM",
+ "whatsapp": "5599992223379",
+ "email": "bonecoarteofc@gmail.com",
+ "city": "Imperatriz",
+ "state": "MA",
+ "instagram": "@bonecoartoficial",
+ "couponCode": "ORIGEM10",
+ "couponDiscount": 10,
+ "couponActive": true,
+ "products": [
+  {
+   "id": "1",
+   "mark": "orbit",
+   "name": "Órbita",
+   "price": 390,
+   "category": "Tecnologia",
+   "description": "Marca circular com órbita dinâmica, ideal para startups e software."
+  },
+  {
+   "id": "2",
+   "mark": "prism",
+   "name": "Prisma",
+   "price": 420,
+   "category": "Estúdio criativo",
+   "description": "Símbolo geométrico com corte de luz, para agências e estúdios."
+  },
+  {
+   "id": "3",
+   "mark": "vertex",
+   "name": "Vértice",
+   "price": 350,
+   "category": "Arquitetura",
+   "description": "Linhas ascendentes que transmitem estrutura e precisão."
+  },
+  {
+   "id": "4",
+   "mark": "aurora",
+   "name": "Aurora",
+   "price": 480,
+   "category": "Beleza",
+   "description": "Curvas suaves e elegantes para marcas de beleza e bem-estar."
+  },
+  {
+   "id": "5",
+   "mark": "pulse",
+   "name": "Pulso",
+   "price": 360,
+   "category": "Saúde & fitness",
+   "description": "Batimento estilizado com energia para clínicas e academias."
+  },
+  {
+   "id": "6",
+   "mark": "nebula",
+   "name": "Nébula",
+   "price": 540,
+   "category": "Games",
+   "description": "Núcleo radiante com aura cósmica para games e streamers."
+  },
+  {
+   "id": "7",
+   "mark": "flux",
+   "name": "Fluxo",
+   "price": 460,
+   "category": "Fintech",
+   "description": "Fluxo contínuo que representa movimento de dados e valores."
+  },
+  {
+   "id": "8",
+   "mark": "root",
+   "name": "Raiz",
+   "price": 330,
+   "category": "Gastronomia",
+   "description": "Folhas orgânicas para marcas naturais, cafés e restaurantes."
+  },
+  {
+   "id": "9",
+   "mark": "signal",
+   "name": "Sinal",
+   "price": 410,
+   "category": "Podcast & mídia",
+   "description": "Ondas de transmissão para podcasts, rádios e criadores."
+  }
+ ],
+ "theme": {
+  "text": "#ffffff",
+  "border": "#ffffff",
+  "primary": "#ffbf00",
+  "surface": "#125d80",
+  "secondary": "#dc2383",
+  "background": "#005596",
+  "buttonText": "#ffffff"
+ },
+ "avatar": "",
+ "banner": "",
+ "motion": true
+}
